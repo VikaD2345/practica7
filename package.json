@@ -1,0 +1,17 @@
+{
+  "name": "practica7",
+  "version": "1.0.0",
+  "description": "API аутентификация + ноутбуки",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^4.18.2",
+    "nanoid": "^3.3.7",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.0"
+  }
+}
